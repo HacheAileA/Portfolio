@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="description" content="Mes projets.">
+		<title>Portfolio</title>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="https://raw.githubusercontent.com/HacheAileA/HacheAileA/refs/heads/main/assets/images/logo/white/hla-dev_square.svg"
+		>
+		<link rel="stylesheet" href="assets/css/style.css">
+		<script src="assets/js/project-card.js" defer></script>
+		<script src="assets/js/gallery.js" defer></script>
+	</head>
+
+	<body>
+		<header class="site-header">
+			<a class="brand" href="index.html">Mon portfolio</a>
+			<nav aria-label="Navigation principale">
+				<a href="index.html">Accueil</a>
+				<a href="projets.html" aria-current="page">Projets</a>
+			</nav>
+		</header>
+
+		<main class="projects-page">
+			<header class="projects-intro">
+				<p class="eyebrow">Portfolio</p>
+				<h1>Mes projets</h1>
+				<p>Projets sur lesquels je travaille.</p>
+			</header>
+
+			<section class="project-grid" aria-label="Liste des projets">
+				<project-card
+					class="project-card"
+					role="article"
+					data-title="Worms HVRSS"
+					data-description="Implémentation en Java d'un jeu « Worms-like »."
+					data-images="assets/images/project-placeholder.svg"
+					data-github="https://github.com/HacheAileA/Worms-HVRSS"
+					data-languages="Java"
+					data-category="Universitaire"
+				>
+				</project-card>
+				
+				<project-card
+					class="project-card"
+					role="article"
+					data-title="Football Manager HRS"
+					data-description="Simulation d'un jeu de gestion d'une équipe de football."
+					data-images="assets/images/project-placeholder.svg"
+					data-github="https://github.com/HacheAileA/Football-Mana-J-er-HRS"
+					data-languages="Java|PostgreSQL"
+					data-category="Universitaire"
+				>
+				</project-card>
+
+				<project-card
+					class="project-card"
+					role="article"
+					data-title="DirSim"
+					data-description="Simulation des instructions de manipulation de l’arborescence des dossiers."
+					data-images="assets/images/project-placeholder.svg"
+					data-github="https://github.com/HacheAileA/DirSim"
+					data-languages="C|Makefile"
+					data-category="Universitaire"
+				>
+				</project-card>
+
+				<project-card
+					class="project-card"
+					role="article"
+					data-title="PitBoard"
+					data-description="Application de visualisation des classements des sports mécaniques et des statistiques des pilotes."
+					data-images="assets/images/pitboard_1.png|assets/images/pitboard_2.png|assets/images/pitboard_3.png|assets/images/pitboard_4.png"
+					data-github="https://github.com/HacheAileA/PitBoard"
+					data-website="https://pitboard-fb5a47.gitlab.io/"
+					data-languages="TypeScript|TSX"
+					data-category="Personnel"
+				>
+				</project-card>
+
+				<project-card
+					class="project-card"
+					role="article"
+					data-title="Colony Flow"
+					data-description="Implémentation en Java d'un jeu « Colony-Flow-like », sélection de boîtes avec des insectes pour faire disparaître une image en pixel art."
+					data-images="assets/images/project-placeholder.svg"
+					data-github="https://github.com/HacheAileA/Colony-Flow"
+					data-languages="Java"
+					data-category="Universitaire"
+				>
+				</project-card>
+			</section>
+		</main>
+
+		<template id="project-card-template">
+			<div class="project-gallery">
+				<button class="gallery-viewer" type="button">
+					<img class="project-image" alt="">
+				</button>
+				<span class="gallery-counter" aria-live="polite"></span>
+			</div>
+
+			<div class="project-content">
+				<span class="project-label"></span>
+				<h2 class="project-title"></h2>
+				<p class="project-description"></p>
+				<div class="project-links"></div>
+				<section class="project-languages" aria-label="Langages utilisés" hidden>
+					<h3>Langages</h3>
+					<ul class="project-language-list"></ul>
+				</section>
+			</div>
+		</template>
+
+		<dialog class="image-lightbox" aria-label="Visionneuse d’images">
+			<button class="lightbox-close" type="button" aria-label="Fermer la visionneuse">×</button>
+			<div class="lightbox-stage">
+				<button class="lightbox-previous" type="button" aria-label="Image précédente">‹</button>
+					<img class="lightbox-image" alt="">
+				<button class="lightbox-next" type="button" aria-label="Image suivante">›</button>
+			</div>
+			<p class="lightbox-counter" aria-live="polite"></p>
+		</dialog>
+	</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#f0f0eb"/>
+  <circle cx="850" cy="320" r="220" fill="#deded5"/>
+  <circle cx="850" cy="320" r="145" fill="#f0f0eb"/>
+  <path d="M0 620 440 250l300 270 180-150 280 250v130H0Z" fill="#deded5"/>
+  <text x="64" y="690" fill="#686868" font-family="Arial, sans-serif" font-size="32">IMAGE DU PROJET</text>
+</svg>
