@@ -12,6 +12,7 @@
 		>
 		<link rel="stylesheet" href="assets/css/style.css">
 		<script src="assets/js/project-card.js" defer></script>
+		<script src="assets/js/terminal-window.js" type="module"></script>
 		<script src="assets/js/gallery.js" defer></script>
 	</head>
 
@@ -65,6 +66,7 @@
 					data-github="https://github.com/HacheAileA/DirSim"
 					data-languages="C|Makefile"
 					data-category="Universitaire"
+					data-demo="dirsim"
 				>
 				</project-card>
 
@@ -73,7 +75,7 @@
 					role="article"
 					data-title="PitBoard"
 					data-description="Application de visualisation des classements des sports mécaniques et des statistiques des pilotes."
-					data-images="assets/images/pitboard_1.png|assets/images/pitboard_2.png|assets/images/pitboard_3.png|assets/images/pitboard_4.png"
+					data-image-folder="assets/images/pitboard"
 					data-github="https://github.com/HacheAileA/PitBoard"
 					data-website="https://pitboard-fb5a47.gitlab.io/"
 					data-languages="TypeScript|TSX"
@@ -90,6 +92,19 @@
 					data-github="https://github.com/HacheAileA/Colony-Flow"
 					data-languages="Java"
 					data-category="Universitaire"
+				>
+				</project-card>
+
+				<project-card
+					class="project-card"
+					role="article"
+					data-title="Calendar"
+					data-description="Application de planification de révisions, avec attachement de fichiers."
+					data-image-folder="assets/images/calendar"
+					data-github="vide"
+					data-website="https://calendar-6d2b84.gitlab.io/"
+					data-languages="TypeScript|TSX"
+					data-category="Personnel"
 				>
 				</project-card>
 			</section>
@@ -114,6 +129,31 @@
 				</section>
 			</div>
 		</template>
+
+		<dialog class="terminal-dialog" aria-labelledby="terminal-title">
+			<section class="terminal-window">
+				<header class="terminal-titlebar">
+					<h2 id="terminal-title">DirSim — Terminal</h2>
+					<button class="terminal-close" type="button" aria-label="Fermer le terminal">×</button>
+				</header>
+				<p class="terminal-status" role="status" aria-live="polite">Le moteur DirSim se chargera à l’ouverture.</p>
+				<div class="terminal-output" role="log" aria-live="polite"></div>
+				<form class="terminal-form">
+					<label class="terminal-prompt" for="terminal-command">~/$</label>
+					<input
+						class="terminal-input"
+						id="terminal-command"
+						type="text"
+						autocomplete="off"
+						spellcheck="false"
+						placeholder="Tape une commande DirSim"
+						disabled
+					>
+					<button class="terminal-submit" type="submit" disabled>Exécuter</button>
+				</form>
+				<button class="terminal-reset" type="button" hidden>Nouvelle session</button>
+			</section>
+		</dialog>
 
 		<dialog class="image-lightbox" aria-label="Visionneuse d’images">
 			<button class="lightbox-close" type="button" aria-label="Fermer la visionneuse">×</button>
