@@ -61,7 +61,7 @@ class ProjectCard extends HTMLElement {
 			.map((language) => language.trim())
 			.filter(Boolean);
 
-		if (!title || !description || !githubUrl || !category || imagePaths.length === 0) {
+		if (!title || !description || !category || imagePaths.length === 0) {
 			delete this.dataset.loading;
 			console.error(
 				imageFolder
@@ -121,7 +121,9 @@ class ProjectCard extends HTMLElement {
 			links.append(link);
 		};
 
-		addLink(githubUrl, "Voir sur GitHub");
+		if (githubUrl) {
+			addLink(githubUrl, "Voir sur GitHub");
+		}
 		if (websiteUrl) {
 			addLink(websiteUrl, "Voir le site");
 		}
